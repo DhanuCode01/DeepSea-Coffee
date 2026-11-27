@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- ============================= -->
+    <!-- Splash Screen -->
+    <!-- ============================= -->
+
+    <dimen name="splash_title_text_size">35sp</dimen>
+
+
+    <!-- ============================= -->
+    <!-- Button -->
+    <!-- ============================= -->
+
+    <!-- Button corner radius -->
+    <dimen name="button_background_radius">12dp</dimen>
+
+    <!-- Button text size -->
+    <dimen name="button_text_size">16sp</dimen>
+
+
+    <!-- ============================= -->
+    <!-- Login Page -->
+    <!-- ============================= -->
+
+    <!-- Login title -->
+    <dimen name="login_title_text_size">28sp</dimen>
+
+    <!-- Login subtitle -->
+    <dimen name="login_subtitle_text_size">14sp</dimen>
+
+    <!-- Normal text -->
+    <dimen name="normal_text_size">14sp</dimen>
+
+</resources>
+
+    <!--<?xml version="1.0" encoding="utf-8"?>
+    <resources>
+        <dimen name="splash_title_text_size">35sp</dimen>
+        <dimen name="button_background_radious">10dp</dimen>
+    </resources>-->

@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "377361343161",
+    "firebase_url": "https://project195-3e5c3-default-rtdb.firebaseio.com",
+    "project_id": "project195-3e5c3",
+    "storage_bucket": "project195-3e5c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377361343161:android:0d35c891fbe0078ff8b168",
+        "android_client_info": {
+          "package_name": "com.example.login_page"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377361343161-1g1qb1b3ue8tiojmfsigbsfq5akvlh2s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAM5mbbZvZRmhD2LAnchvVjarR-5gn2F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377361343161-1g1qb1b3ue8tiojmfsigbsfq5akvlh2s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377361343161:android:ad780fb1ddbf825bf8b168",
+        "android_client_info": {
+          "package_name": "com.nibm.myshop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377361343161-m6k2r5av47iptptd3q0umd5lp9le15r0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nibm.myshop",
+            "certificate_hash": "9ebe93da1eee21b021315d171dc2a29f2a11e8e6"
+          }
+        },
+        {
+          "client_id": "377361343161-1g1qb1b3ue8tiojmfsigbsfq5akvlh2s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAM5mbbZvZRmhD2LAnchvVjarR-5gn2F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377361343161-1g1qb1b3ue8tiojmfsigbsfq5akvlh2s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

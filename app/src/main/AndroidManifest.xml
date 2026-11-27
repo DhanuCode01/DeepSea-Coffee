@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Camera hardware is optional -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" /> <!-- Permission to read external storage -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" /> <!-- Internet permission for Cloudinary and Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />  <!-- Permission to access the camera -->
+
+    <application
+        android:name=".Cloudinary.MyShopApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Login_Page">
+        <activity
+            android:name=".ui.activities.CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.AddProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.AdminProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.DashBoardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.UserProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.BaseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.SignInActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.activities.LoginActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".ui.activities.Splash_Activity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.activities.MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/nav_products"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Products" />
+
+    <item
+        android:id="@+id/nav_about_us"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="About Us" />
+
+    <!-- Admin User Only -->
+    <item
+        android:id="@+id/nav_admin"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Admin"
+        android:visible="false" />
+
+
+</menu>

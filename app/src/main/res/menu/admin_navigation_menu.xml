@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Default Screen -->
+        <item
+            android:id="@+id/nav_admin_orders"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Orders"
+            android:checked="true" />
+
+        <!-- Add Product -->
+        <item
+            android:id="@+id/nav_admin_add_product"
+            android:icon="@android:drawable/ic_input_add"
+            android:title="Add Product" />
+
+        <!-- Update Product -->
+        <item
+            android:id="@+id/nav_admin_update_product"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Update Product" />
+
+    </group>
+
+</menu>

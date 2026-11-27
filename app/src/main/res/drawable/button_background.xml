@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Button gradient -->
+    <gradient
+        android:type="linear"
+        android:angle="90"
+        android:startColor="@color/light_primary"
+        android:endColor="@color/light_accent" />
+
+    <!-- Rounded corners -->
+    <corners
+        android:radius="@dimen/button_background_radius" />
+
+    <!-- Space inside the button -->
+    <padding
+        android:left="16dp"
+        android:top="12dp"
+        android:right="16dp"
+        android:bottom="12dp" />
+
+</shape>

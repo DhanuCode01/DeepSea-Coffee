@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@drawable/splash"
+
+    tools:context=".ui.activities.Splash_Activity">
+
+
+    <!-- ============================= -->
+    <!-- App Logo Card -->
+    <!-- ============================= -->
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/card_logo"
+
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+
+        app:cardBackgroundColor="?attr/colorTertiary"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="12dp"
+
+        app:strokeWidth="1dp"
+        app:strokeColor="?attr/colorSecondary"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.38">
+
+
+        <!-- Logo -->
+
+        <ImageView
+            android:id="@+id/iv_logo"
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            android:padding="22dp"
+
+            android:contentDescription="@string/app_name"
+            android:scaleType="centerInside"
+
+            android:src="@drawable/logo" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+    <!-- ============================= -->
+    <!-- App Name -->
+    <!-- ============================= -->
+
+    <com.example.login_page.utils.LBV_TextViewBold
+        android:id="@+id/tv_app_name"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="20dp"
+
+        android:text="@string/app_name"
+
+        android:textColor="?attr/colorPrimary"
+
+        android:textSize="@dimen/splash_title_text_size"
+
+        android:letterSpacing="0.02"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/card_logo" />
+
+
+    <!-- ============================= -->
+    <!-- Tagline -->
+    <!-- ============================= -->
+
+    <TextView
+        android:id="@+id/tv_tagline"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="40dp"
+
+        android:text="@string/app_tagline"
+
+        android:textColor="?attr/colorOnSurface"
+
+        android:textSize="11sp"
+
+        android:letterSpacing="0.18"
+
+        android:alpha="0.85"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/tv_app_name" />
+
+
+    <!-- ============================= -->
+    <!-- Left Decorative Line -->
+    <!-- ============================= -->
+
+    <View
+        android:id="@+id/view_line_left"
+
+        android:layout_width="70dp"
+        android:layout_height="1dp"
+
+        android:layout_marginEnd="12dp"
+
+        android:background="?attr/colorSecondary"
+
+        android:alpha="0.8"
+
+        app:layout_constraintEnd_toStartOf="@id/iv_leaf"
+        app:layout_constraintTop_toTopOf="@id/iv_leaf"
+        app:layout_constraintBottom_toBottomOf="@id/iv_leaf" />
+
+
+    <!-- ============================= -->
+    <!-- Small Decorative Leaf -->
+    <!-- ============================= -->
+
+    <ImageView
+        android:id="@+id/iv_leaf"
+
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+
+        android:layout_marginTop="18dp"
+
+        android:contentDescription="@null"
+
+        android:src="@drawable/logo2"
+
+        android:scaleType="centerInside"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/tv_tagline" />
+
+
+    <!-- ============================= -->
+    <!-- Right Decorative Line -->
+    <!-- ============================= -->
+
+    <View
+        android:id="@+id/view_line_right"
+
+        android:layout_width="70dp"
+        android:layout_height="1dp"
+
+        android:layout_marginStart="12dp"
+
+        android:background="?attr/colorSecondary"
+
+        android:alpha="0.8"
+
+        app:layout_constraintStart_toEndOf="@id/iv_leaf"
+        app:layout_constraintTop_toTopOf="@id/iv_leaf"
+        app:layout_constraintBottom_toBottomOf="@id/iv_leaf" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

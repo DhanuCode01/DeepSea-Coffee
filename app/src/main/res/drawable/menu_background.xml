@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background color using your theme accent color -->
+    <gradient
+        android:type="linear"
+        android:angle="90"
+        android:startColor="@color/light_primary"
+        android:endColor="@color/light_accent" />
+
+    <!-- Rounded top corners -->
+    <corners
+        android:topLeftRadius="20dp"
+        android:topRightRadius="20dp"
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="0dp" />
+
+    <!-- Border using your primary color -->
+    <stroke
+        android:width="3dp"
+        android:color="@color/light_primary" />
+
+</shape>

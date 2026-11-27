@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Login_Page"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="colorOnPrimary">@color/dark_on_primary</item>
+
+        <item name="colorSecondary">@color/dark_secondary</item>
+        <item name="colorOnSecondary">@color/dark_on_secondary</item>
+
+        <item name="colorTertiary">@color/dark_accent</item>
+        <item name="colorOnTertiary">@color/dark_on_accent</item>
+
+
+    </style>
+
+    <style name="Theme.Login_Page"
+        parent="Base.Theme.Login_Page" />
+
+
+
+        <!-- Circular Logo Image Style -->
+        <style name="CircularImage">
+            <item name="cornerFamily">rounded</item>
+            <item name="cornerSize">50%</item>
+        </style>
+
+
+
+</resources>

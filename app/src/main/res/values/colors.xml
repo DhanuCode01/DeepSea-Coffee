@@ -1,0 +1,39 @@
+<resources>
+
+    <!-- Light Theme -->
+    <color name="light_primary">#393E46</color>
+    <color name="light_on_primary">#F7F7F7</color>
+
+    <color name="light_secondary">#929AAB</color>
+    <color name="light_on_secondary">#F7F7F7</color>
+
+    <color name="light_accent">#EEEEEE</color>
+    <color name="light_on_accent">#393E46</color>
+
+
+
+
+        <!-- Dark Theme -->
+        <color name="dark_primary">#F7F7F7</color>
+        <color name="dark_on_primary">#393E46</color>
+
+        <color name="dark_secondary">#929AAB</color>
+        <color name="dark_on_secondary">#393E46</color>
+
+        <color name="dark_accent">#EEEEEE</color>
+        <color name="dark_on_accent">#393E46</color>
+
+
+    <color name="black">#000000</color>
+    <color name="colorSnackBarError">#FF0000</color>
+    <color name="colorSnackBarSuccess">#01FE08</color>
+
+
+    <color name="status_cart">#757575</color>
+    <color name="status_pending">#FF9800</color>
+    <color name="status_confirmed">#2196F3</color>
+    <color name="status_preparing">#9C27B0</color>
+    <color name="status_ready">#008577</color>
+    <color name="status_completed">#4CAF50</color>
+    <color name="status_default">#757575</color>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Application -->
+    <string name="app_name">DeepSea Mobile</string>
+    <string name="app_logo_description">Application Logo</string>
+    <string name="app_tagline">🤝Powering Great Minds😎</string>
+
+    <!-- ============================= -->
+    <!-- Login -->
+    <!-- ============================= -->
+
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Please login to continue</string>
+
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">LOGIN</string>
+
+    <string name="register_text">Don\'t have an account? Register</string>
+
+
+    <!-- ============================= -->
+    <!-- Sign Up -->
+    <!-- ============================= -->
+
+    <string name="signup_title">Create Account</string>
+
+    <string name="first_name_hint">First Name</string>
+    <string name="last_name_hint">Last Name</string>
+
+    <string name="confirm_password_hint">Confirm Password</string>
+
+    <string name="terms_conditions">I agree to the Terms and Conditions</string>
+
+    <string name="signup_button">SIGN UP</string>
+
+    <string name="already_have_account">Already have an account? Sign In</string>
+
+    <!-- Validation Error Messages -->
+    <string name="err_meg_enter_first_name">Please enter your first name.</string>
+    <string name="err_meg_enter_last_name">Please enter your last name.</string>
+    <string name="err_meg_enter_email">Please enter your email address.</string>
+    <string name="err_meg_enter_password">Please enter your password.</string>
+    <string name="err_meg_enter_confirm_password">Please confirm your password.</string>
+    <string name="err_meg_password_mismatch">Passwords do not match.</string>
+    <string name="err_meg_accept_terms">Please accept the Terms and Conditions.</string>
+    <string name="err_meg_enter_mobile">Please enter your Mobile Number.</string>
+    <string name="err_meg_enter_mobile_type">Please enter a valid 10-digit mobile number.</string>
+    <string name="err_meg_enter_image">Please select a profile image first.</string>
+
+
+    <string name="registration_failed">Registration_failed.</string>
+    <string name="registered_successfully">You are registered successfully. Your User ID is</string>
+    <string name="please_Wait">Please wait...</string>
+
+
+    <!-- ============================= -->
+    <!-- Forgot Password -->
+    <!-- ============================= -->
+
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_description">Enter your email address and we will send you a password reset link.</string>
+    <string name="forgot_email_hint">Email</string>
+    <string name="reset_password_button">RESET PASSWORD</string>
+    <string name="back_to_signin">Back to Sign In</string>
+
+    <string name="email_sent_Success">Please Check Your Email &amp; Reset Password! </string>
+    <string name="email_sent_error">An error occurred</string>
+
+    <!-- ============================= -->
+    <!-- User Profile Activity -->
+    <!-- ============================= -->
+    <string name="READ_STORAGE_PERMISSION_DENIED">Oops,you just denied the permission for storage...</string>
+    <string name="Image_selection_Failed">Image Selected Failed. Try Again..</string>
+    <string name="msg_profile_update_success">Your Profile updated successfully</string>
+
+    <string name="READ_CAMERA_PERMISSION_DENIED">Oops,Camera permission is required to take a photo...</string>
+
+    Camera permission is required to take a photo.
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <!-- ============================= -->
+    <!-- Add Product Activity -->
+    <!-- ============================= -->
+
+    <string name="add_product_title">Add Product</string>
+
+    <!-- Product Input Fields -->
+    <string name="product_name_hint">Product Name</string>
+    <string name="product_description_hint">Product Description</string>
+    <string name="product_price_hint">Product Price</string>
+
+    <!-- Product Image -->
+    <string name="product_image_hint">Select Product Image</string>
+    <string name="product_image_description">Product Image</string>
+    <string name="err_meg_enter_product_image">Please select a product image.</string>
+
+    <!-- Product Validation Messages -->
+    <string name="err_meg_enter_product_name">Please enter the product name.</string>
+    <string name="err_meg_enter_product_description">Please enter the product description.</string>
+    <string name="err_meg_enter_product_price">Please enter the product price.</string>
+    <string name="err_meg_enter_valid_product_price">Please enter a valid price greater than zero.</string>
+
+    <!-- Product Actions -->
+    <string name="save_product_button">SAVE PRODUCT</string>
+    <string name="product_saved_successfully">Product saved successfully.</string>
+    <string name="product_save_failed">Failed to save product. Please try again.</string>
+    <string name="please_select_product_image">Please select a product image.</string>
+
+    <!-- Cloudinary  -->
+    <string name="cloudinary_not_return">"Cloudinary did not return an image URL."</string>
+
+
+    <!-- Admin Navigation  -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+</resources>

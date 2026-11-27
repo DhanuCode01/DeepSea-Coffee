@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected / Checked -->
+    <item
+        android:color="?attr/colorOnPrimary"
+        android:state_checked="true" />
+
+    <!-- Unselected / Unchecked -->
+    <item
+        android:color="?attr/colorPrimary"
+        android:state_checked="false" />
+
+    <!-- Default -->
+    <item
+        android:color="?attr/colorPrimary" />
+
+</selector>
